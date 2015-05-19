@@ -1,4 +1,4 @@
-####My rasters aren't in output/raster
+####My clip rasters aren't in output/rasters
 
 -> check if you can use the command 'gdalwarp' in a terminal, if not add "C:/[...]/Qgis [nameversion]/bin" to your PATH.
 
