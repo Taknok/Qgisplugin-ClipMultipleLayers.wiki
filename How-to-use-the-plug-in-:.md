@@ -1,4 +1,4 @@
-### How to use the plug in :+1: 
+### How to use the plug in : 
 To use the same project : [download the exemple project](https://drive.google.com/file/d/0B2C3bbpA-keEYTRfX2N3YjZvYXM/view?usp=sharing)
  
 1. Create a polygon named selection like this (here I don't want to clip ROUTE NOMMEE so I don't display it).
