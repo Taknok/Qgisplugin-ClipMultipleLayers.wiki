@@ -4,8 +4,8 @@ To use the same project : [download the exemple project](https://drive.google.co
 1. Create a polygon named selection like this (here I don't want to clip ROUTE NOMMEE so I don't display it).
 ![Begin](https://lh4.googleusercontent.com/UP93HvPmROmuAFtIU1z3vx2dqdwGbnLXj9Ek2Ca8kILoudKAZ_3DRV4Q1oh1wynY2skkVfwNc_7R3KI=w1886-h779)
 
-2. Start the plugin : 
-![Start plugin](https://lh5.googleusercontent.com/AMYDxEiIx9UXulYJ8juM7S4vVU27zhOedG2n7Uz623FVyEKRz_W3pIIMyQZTGkLUdUnwx7Xq5yKIHNA=w1886-h779)
+2. Start the plugin (2 options) : 
+![Start plugin](https://lh3.googleusercontent.com/uerJ_JLPMIOYrywrmUX5N0qYcpfZ_MKgCJof3OGEBWdAkaWlk9HQ615xJcs6jviYrsgvOzy94kdG3js=w1886-h779)
 
 3. Read and accept : 
 ![](https://lh6.googleusercontent.com/Cxa4u1d88YAOmd7lwJO3yJWnAv-sPqUWdXxjLqRIDLD6iZLZFnqzFZnVrwZ8AZDytLDbx4M2A8qHBU8=w1886-h779)
