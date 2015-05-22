@@ -16,7 +16,7 @@ To use the same project : [download the exemple project](https://drive.google.co
 ![](https://lh3.googleusercontent.com/-QlHSs5P9m7M/VV7VjSvRJhI/AAAAAAAAAB8/igNXAQq7cNc/s863/etape4.PNG)
 
 6. In output/vector -> all vectors layers clip : 
-![](https://lh3.googleusercontent.com/-AxnKQjhCqXo/VV7Vjn0xKHI/AAAAAAAAABw/0aPGlbpAc1Q/s772/etape5.PNG)
+![](https://lh3.googleusercontent.com/-8GNqTXsNbp4/VV7VkfamxzI/AAAAAAAAAB4/1ip85hvHAKg/s800/etape6.PNG)
 In output/raster -> all rasters layers clip : 
 ![](https://lh3.googleusercontent.com/-pWwBDpmDjkc/VV7VkC2RDvI/AAAAAAAAABs/WHkXxMeoIEc/s640/etape6.2.PNG)
 
