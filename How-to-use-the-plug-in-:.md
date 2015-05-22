@@ -17,7 +17,7 @@ To use the same project : [download the exemple project](https://drive.google.co
 
 6. In output/vector -> all vectors layers clip : 
 ![](https://lh3.googleusercontent.com/-8GNqTXsNbp4/VV7VkfamxzI/AAAAAAAAAB4/1ip85hvHAKg/s800/etape6.PNG)
-In output/raster -> all rasters layers clip : 
+In output/raster -> all rasters layers clip : (if there isn't file check [Error](https://github.com/Taknok/Qgisplugin-ClipMultipleLayers/wiki/Errors))
 ![](https://lh3.googleusercontent.com/-pWwBDpmDjkc/VV7VkC2RDvI/AAAAAAAAABs/WHkXxMeoIEc/s640/etape6.2.PNG)
 
 7. Results : 
