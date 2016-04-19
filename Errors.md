@@ -5,3 +5,5 @@
 path exemple : C:\Program Files (x86)\QGIS Wien\bin
 
 * check if your files are in the same CRS
+
+####Input layer has unsupported geometry type 
