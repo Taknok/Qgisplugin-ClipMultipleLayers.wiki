@@ -15,4 +15,4 @@ Use the stable version of processing by doing this steps :
 
 * processing 
 
-* your version is newer than the online, downgrade it ? -> Yes
+* the available version is older than the installed version, downgrade it ? -> Yes
