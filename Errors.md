@@ -9,7 +9,7 @@ path exemple : C:\Program Files (x86)\QGIS Wien\bin
 ####Input layer has unsupported geometry type 
 The processing plugin beta version is installed with Qgis 2.14 and provide use of points and lines vectors
 
-Use the stable version of processing : 
+Use the stable version of processing by doing this steps : 
 
 * Extension 
 
