@@ -7,3 +7,6 @@ path exemple : C:\Program Files (x86)\QGIS Wien\bin
 * check if your files are in the same CRS
 
 ####Input layer has unsupported geometry type 
+The processing plugin beta version is installed with Qgis 2.14 and provide use of points and lines vectors
+Use the stable version of processing : 
+*Extension -> processing -> your version is newer than the online, downgrade it ? -> Yes
