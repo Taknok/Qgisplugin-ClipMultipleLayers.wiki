@@ -1,6 +1,6 @@
 ### How to use the plug in : 
-To use the same project : [download the exemple project](https://drive.google.com/file/d/0B2C3bbpA-keEYTRfX2N3YjZvYXM/view?usp=sharing)
- 
+To use the same project : [download the exemple project](https://drive.google.com/file/d/0B2C3bbpA-keEYTRfX2N3YjZvYXM/view?usp=drivesdk&resourcekey=0-GEoEygmp1N-F0iWvM1ezFA)
+
 1. Create a polygon named selection like this (here I don't want to clip ROUTE NOMMEE so I don't display it).
 ![Begin](https://lh3.googleusercontent.com/-nYI4ZaUvhSc/VV7Vi09Dh_I/AAAAAAAAACU/YHmr7B7fNFg/s640/etape1.PNG)
 
