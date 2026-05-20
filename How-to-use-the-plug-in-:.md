@@ -1,26 +1,18 @@
-### How to use the plug in : 
-To use the same project : [download the exemple project](https://drive.google.com/file/d/0B2C3bbpA-keEYTRfX2N3YjZvYXM/view?usp=sharing&resourcekey=0-GEoEygmp1N-F0iWvM1ezFA)
+# How to use the plug in : 
+To use the same project : https://github.com/Taknok/Qgisplugin-ClipMultipleLayers/tree/dev/example
 
-1. Create a polygon named selection like this (here I don't want to clip ROUTE NOMMEE so I don't display it).
-![Begin](https://lh3.googleusercontent.com/-nYI4ZaUvhSc/VV7Vi09Dh_I/AAAAAAAAACU/YHmr7B7fNFg/s640/etape1.PNG)
+1. Create a polygon layer used as mask to cut the other layers:
+<img alt="Intial state of project" src="https://github.com/user-attachments/assets/901de9b8-7c20-4def-a689-845476d51e03" />
 
-2. Start the plugin (2 options) : 
-![Start plugin](https://lh3.googleusercontent.com/-dVCvVREigUI/VV7VitDBVGI/AAAAAAAAACI/U5UaHesm1AY/s720/etape2.PNG)
+2. Start the plugin (2 options):
+<img alt="Start the plugin" src="https://github.com/user-attachments/assets/7ce00721-b354-406f-a80a-043b972266f4" />
 
-3. Read and accept : 
-![](https://lh3.googleusercontent.com/-auvr4m6NFHk/VV7Vi8BLCQI/AAAAAAAAACE/K0TG3AALY8k/s720/etape3.PNG)
+3. Default selection is based on visibility of object:
+<img alt="Interface dialogue of the plugin" src="https://github.com/user-attachments/assets/f15c0d3f-a611-4a39-90f6-57983f556483" />
 
-4. Let work the plugin
+4. Result:
+<img alt="Layers cut by plugin" src="https://github.com/user-attachments/assets/f5e44162-0338-4bda-8fbc-e36e8dff034b" />
 
-5. When the plugin have finished, open your project directory : 
-![](https://lh3.googleusercontent.com/-QlHSs5P9m7M/VV7VjSvRJhI/AAAAAAAAAB8/igNXAQq7cNc/s863/etape4.PNG)
-
-6. In output/vector -> all vectors layers clip : 
-![](https://lh3.googleusercontent.com/-8GNqTXsNbp4/VV7VkfamxzI/AAAAAAAAAB4/1ip85hvHAKg/s800/etape6.PNG)
-In output/raster -> all rasters layers clip : (if there isn't file check [Error](https://github.com/Taknok/Qgisplugin-ClipMultipleLayers/wiki/Errors))
-![](https://lh3.googleusercontent.com/-pWwBDpmDjkc/VV7VkC2RDvI/AAAAAAAAABs/WHkXxMeoIEc/s640/etape6.2.PNG)
-
-7. Results : 
-![](https://lh3.googleusercontent.com/-tgHxRFl9dgM/VV7VkkZHUiI/AAAAAAAAACY/NWAAJ0NrRqY/s720/etape7.PNG)
-
-![](https://lh3.googleusercontent.com/-DivQwMrYDWc/VV7VlGbk9WI/AAAAAAAAACA/WmqDYfwfLTo/s640/etape8.PNG)
+# Errors:
+## 1. `Multi Type format error`
+When trying to "convert" a layer with mixed data type into a format that doesn't support it, an error "Multi Type format error" may be returned by QGis.
