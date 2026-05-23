@@ -1,5 +1,5 @@
 # How to use the plug in : 
-To use the same project : https://github.com/Taknok/Qgisplugin-ClipMultipleLayers/tree/main/example
+To use the same project : https://github.com/Taknok/Qgisplugin-ClipMultipleLayers/tree/master/example
 
 1. Create a polygon layer used as mask to cut the other layers:
 <img alt="Intial state of project" src="https://github.com/user-attachments/assets/901de9b8-7c20-4def-a689-845476d51e03" />
